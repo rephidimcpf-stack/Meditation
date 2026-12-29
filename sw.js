@@ -1,9 +1,9 @@
 /* 365 Days with God — offline cache */
-var CACHE = 'dw365-v2-icon';
+var CACHE = 'dw365-v3-flat';
 var ASSETS = [
   './', './index.html', './manifest.webmanifest',
-  './icons/icon-192.png', './icons/icon-512.png',
-  './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'
+  './icon-192.png', './icon-512.png',
+  './icon-maskable-512.png', './apple-touch-icon.png'
 ];
 
 self.addEventListener('install', function (e) {

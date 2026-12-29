@@ -1,22 +1,24 @@
-365 Days with God — installable web app
-=======================================
+365 Days with God — installable web app (FLAT package, no folders)
+==================================================================
 
-Files in this folder:
-  index.html            the app (everything is inside this one file)
-  manifest.webmanifest  app name, colours and home-screen icon
-  sw.js                 service worker — lets the app work with no internet
-  icons/                the home-screen icons (192, 512, maskable, apple-touch)
+Upload ALL these files together into the SAME GitHub folder:
+  index.html
+  manifest.webmanifest
+  sw.js
+  icon-192.png
+  icon-512.png
+  icon-maskable-512.png
+  apple-touch-icon.png
+  README.txt
 
-How to install it on a phone
-----------------------------
-1. Put this whole folder on any https web address — GitHub Pages, Netlify,
-   Cloudflare Pages or Firebase Hosting all work (they are free).
-2. Open that address in Chrome on Android or Safari on iPhone.
-3. Android Chrome: an "Install on this phone" button appears on the Today
-   screen — tap it, or use the browser menu > Install app / Add to Home screen.
-   iPhone Safari: tap Share > Add to Home Screen.
-4. The icon (sun over an open book) appears on the home screen and the app
-   opens full-screen, with no address bar, and works offline after the first open.
+GitHub steps
+------------
+1. Open the GitHub repository folder where index.html is.
+2. Add file > Upload files.
+3. Upload all 8 files above (no folder). Replace old files if asked.
+4. Commit changes.
+5. Wait 1-2 minutes for GitHub Pages.
+6. On phone Chrome, close the old tab completely, open the link again, refresh.
+7. Tap Install app / Add to Home screen. Sun-over-book icon should show.
 
-Opening index.html straight from the phone's file manager still works too —
-you just get the app without the install step.
+Do not upload only index.html. Icon needs manifest + icon files beside it.

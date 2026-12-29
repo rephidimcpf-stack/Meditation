@@ -1,7 +1,7 @@
 {
   "name": "365 Days with God",
   "short_name": "365 Days",
-  "description": "Nine devotional classics \u2014 one reading for every day of the year.",
+  "description": "Nine devotional classics — one reading for every day of the year.",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
@@ -16,25 +16,25 @@
   ],
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-maskable-512.png",
+      "src": "icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "./icons/apple-touch-icon.png",
+      "src": "apple-touch-icon.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
