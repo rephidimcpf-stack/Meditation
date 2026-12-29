@@ -1,5 +1,5 @@
 /* 365 Days with God — offline cache */
-var CACHE = 'dw365-v1';
+var CACHE = 'dw365-v2-icon';
 var ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png',
