@@ -1,0 +1,18 @@
+{
+  "name": "365 Days with God",
+  "short_name": "365 Days",
+  "description": "Nine devotional classics — one reading for every day of the year.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4ecdb",
+  "theme_color": "#f4ecdb",
+  "lang": "en",
+  "categories": ["books", "lifestyle"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
